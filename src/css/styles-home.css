@@ -1,0 +1,45 @@
+@import url(./base/variables.css);
+
+/* ==========RESET=========== */
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+
+header{
+    position: relative;
+}
+
+.header-background{
+    width: 100%;
+}
+
+.logo{
+    position: absolute;
+    left: 0px;
+    top: -90px;
+    width: 330px;
+}
+
+.btn-order{
+    position: absolute;
+    right: 60px;
+    top: 180px;
+}
+
+header p{
+    position: absolute;
+    left: 40px;
+    bottom: 200px;
+    width: 640px;
+    color: var(--color-background);
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-title);
+    font-weight: 700;
+    text-shadow: 2px 2px 4px var(--color-black);
+}

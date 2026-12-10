@@ -1,0 +1,18 @@
+:root{
+
+    /* colors */  /* colors */
+    --color-background : #EFE7DA ;
+    --color-primary : #B15234;
+    --color-secondary : #125F55;
+    --color-primary-accent : #7E170C;
+    --color-secondary-accent : #03241E;
+    --color-black : #171414;
+    /* fonts */  /* fonts */
+    --font-family-title :"Labrada", serif;
+    --font-family-body : "Labrada", serif;
+    --font-family-description : "Inika", serif;
+
+    --font-size-title : 2rem;
+    --font-size-body : 1.5rem;
+    --font-size-description : 1rem;
+}
