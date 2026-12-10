@@ -13,6 +13,7 @@
 
 header{
     position: relative;
+    display: flex;
 }
 
 .header-background{
@@ -41,5 +42,64 @@ header p{
     font-family: var(--font-family-body);
     font-size: var(--font-size-title);
     font-weight: 700;
-    text-shadow: 2px 2px 4px var(--color-black);
+    
+}
+
+
+
+.section-menu{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+    background-color: var(--color-background);
+}
+
+.menu-container{
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 80px 100px;
+}
+
+.menu-card{
+    position: relative;
+}
+
+.menu-food{
+    width: 240px;
+}
+
+.menu-details{
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-details p{
+    width: 140px;
+    color: var(--color-background);
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-description);
+    
+}
+
+.menu-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-price span{
+    color: var(--color-background);
+    font-family: var(--font-family-description);
+    font-size: var(--font-size-description);
+    font-weight: 700;
+    
+}
+
+.menu-price img{
+    width: 80px;
 }
